@@ -7,7 +7,7 @@
     form: 'https://script.google.com/macros/s/AKfycbz_BBlTKdD-vJGlte5VBt5yMyAcki7qTX9ckQWw0W-3__0wJgSOI9AsZu4GvP72FCoeWg/exec'
   };
   /* true setelah KATALIS Form dibuka untuk akses tanpa login */
-  var FORM_DI_PAGES = false;
+  var FORM_DI_PAGES = true;
   var APP = document.body.getAttribute('data-app');
   var HAL_UTAMA = new URL('./', location.href).href;
   var HAL_FORM = new URL('form.html', location.href).href;
